@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213775974514",
+    "project_id": "budgetbunny-7d6c9",
+    "storage_bucket": "budgetbunny-7d6c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213775974514:android:a4557f7fbf781d2d8142eb",
+        "android_client_info": {
+          "package_name": "com.vcsd.budgetbunnypoe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCU3TlFKDSmngEL17VasNiDyTJvb2-VPIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

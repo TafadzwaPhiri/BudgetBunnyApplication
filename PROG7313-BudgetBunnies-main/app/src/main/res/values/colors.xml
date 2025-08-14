@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!--<color name="teal">#008080</color>-->
+
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorPrimaryLight">#C8E6C9</color>
+    <color name="colorAccent">#8BC34A</color>
+    <color name="teal">#02f5d5</color>
+    <color name="text_primary">#2D3748</color>
+    <color name="text_secondary">#718096</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="amount_spent">#F56565</color>
+    <color name="amount_left">#48BB78</color>
+    <color name="button_background">#4299E1</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="background_dark">#1A1B2E</color>
+    <color name="accent_purple">#8B5CF6</color>
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_teal">#14B8A6</color>
+    <color name="accent_orange">#F59E0B</color>
+    <color name="progress_background">#3F3F5C</color>
+    <color name="progress_fill">#F59E0B</color>
+    <color name="background_start">#1A1E3C</color>
+    <color name="background_end">#2D3A7C</color>
+    <color name="card_background_dark">#2A2E5B</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="accent_primary">#4776E6</color>
+    <color name="accent_secondary">#8E54E9</color>
+    <color name="accent_success">#2ECC71</color>
+    <color name="accent_warning">#F39C12</color>
+    <color name="accent_danger">#E74C3C</color>
+    <color name="badge_unlocked_start">#4776E6</color>
+    <color name="badge_unlocked_end">#8E54E9</color>
+    <color name="badge_locked_start">#BDC3C7</color>
+    <color name="badge_locked_end">#95A5A6</color>
+    <color name="ribbon_start">#FF9800</color>
+    <color name="ribbon_end">#F57C00</color>
+
+    <color name="purple_200">#0F9D58</color>
+    <color name="purple_500">#0F9D58</color>
+    <color name="purple_700">#0F9D58</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="grey">#aaa</color>
+    <color name="button_color">#1E573B</color>
+
+    <color name="yellow">#FFEB3B</color>
+    <color name="red">#F44336</color>
+
+</resources>
+
+
